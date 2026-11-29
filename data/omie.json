@@ -1,106 +1,106 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "source": "OMIE",
   "file_version": 1,
-  "average": 208.88,
-  "min": 182.5,
-  "max": 247.25,
+  "average": 222.07,
+  "min": 185.0,
+  "max": 287.59,
   "hourly": [
     {
       "label": "00:00",
-      "price": 225.3
+      "price": 197.49
     },
     {
       "label": "01:00",
-      "price": 208.65
+      "price": 190.15
     },
     {
       "label": "02:00",
-      "price": 202.16
+      "price": 187.65
     },
     {
       "label": "03:00",
-      "price": 200.55
+      "price": 188.6
     },
     {
       "label": "04:00",
-      "price": 196.54
+      "price": 188.66
     },
     {
       "label": "05:00",
-      "price": 200.55
+      "price": 195.27
     },
     {
       "label": "06:00",
-      "price": 214.31
+      "price": 228.91
     },
     {
       "label": "07:00",
-      "price": 215.84
+      "price": 266.0
     },
     {
       "label": "08:00",
-      "price": 211.84
+      "price": 283.47
     },
     {
       "label": "09:00",
-      "price": 193.72
+      "price": 245.79
     },
     {
       "label": "10:00",
-      "price": 194.6
+      "price": 216.33
     },
     {
       "label": "11:00",
-      "price": 189.94
+      "price": 190.38
     },
     {
       "label": "12:00",
-      "price": 188.0
+      "price": 187.16
     },
     {
       "label": "13:00",
-      "price": 186.51
+      "price": 188.44
     },
     {
       "label": "14:00",
-      "price": 185.63
+      "price": 190.7
     },
     {
       "label": "15:00",
-      "price": 187.71
+      "price": 205.2
     },
     {
       "label": "16:00",
-      "price": 208.1
+      "price": 220.29
     },
     {
       "label": "17:00",
-      "price": 231.56
+      "price": 251.84
     },
     {
       "label": "18:00",
-      "price": 243.63
+      "price": 274.62
     },
     {
       "label": "19:00",
-      "price": 246.34
+      "price": 282.35
     },
     {
       "label": "20:00",
-      "price": 239.93
+      "price": 272.91
     },
     {
       "label": "21:00",
-      "price": 226.83
+      "price": 256.82
     },
     {
       "label": "22:00",
-      "price": 216.06
+      "price": 216.94
     },
     {
       "label": "23:00",
-      "price": 198.94
+      "price": 203.59
     }
   ]
 }
